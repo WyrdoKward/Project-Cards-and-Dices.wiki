@@ -12,8 +12,22 @@ A la fin de son timer, peut disparaître après avoir causaé son méfait, ou bi
   * échec : conséquence négative propre à cette menace sur le follower ou autre
 
 ## Attributs pour le Scriptable Object : 
-* 
-* threatTime : Temps imparti avant que la menace fasse effet
-* color : couleur de la carte
-* isLoop : true si le timer doit recommencer tant qu'elle n'est pas neutralisée
-* dices : les dés pour son test
+### BaseCardSO 
+* `name`
+* `description`
+* `artwork`
+* `BgColor`
+* `thisCardGameObject` : Référence au GO pour praticité
+* `isUnique`
+
+### ThreatCardSO (Hérite de BaseCardSO)
+
+* `threatTime `: Temps imparti avant que la menace fasse effet
+* `Outcomes` : L'objet `ThreatOutcomeSO `qui implémentes les évènements à la fin du timer
+
+### ThreatOutcomeSO (Référencé dans ThreatCardSO par composition)
+
+* `CardSO` : référence au ThreatCardSO pour accéder facilement à ses membres
+* `isLoop `: true si le timer doit recommencer tant qu'elle n'est pas neutralisée
+
+Implémente la gestion des outcomes via le DP Strategy, afin de fournir une trame à chacune de ses implémentation concrète (xxxOutcomeSO)
