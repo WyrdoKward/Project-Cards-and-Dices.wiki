@@ -1,15 +1,17 @@
-## Général
+# Fonctionnel
 Pas forcément un "monstre" mais peut représenter une menace + abstraite (météo, maladie, malédiction...).
 Possède son propre timer, qui déclenche une action à la fin (Combat, Consommation d'une ressource, blessure d'un follower, spawn d'une autre menace...).
 Un follower (ou autre -invocation...) peut snapper sur la menace avant la fin du temps imparti pour tenter de la neutraliser.
 
 A la fin de son timer, peut disparaître après avoir causaé son méfait, ou bien réinitialiser le timer et recommencer jusqu'à ce que la menace soit gérée.
 
+# Technique
 ## Fin du timer
-* Si menace laissée seule : `ExecuteThreat()`
-* Si gérée : Test si Failure ou Success
+* Si gérée : Test si Failure ou Success via `ThreatOutcomeSO._thisCard.AttemptToResolve()`
   * réussite : neutralisation de la menace
   * échec : conséquence négative propre à cette menace sur le follower ou autre
+> Voir pour déplacer `AttemptToResolve()` directement dans le ThreatOutcomeSO
+* Si menace laissée seule : `ThreatOutcomeSO.ConcreteExecuteThreat()` (+ hooks)
 
 ## Attributs pour le Scriptable Object : 
 ### BaseCardSO 
