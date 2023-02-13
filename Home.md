@@ -2,6 +2,7 @@
 **Graphisme**
 * [Consistent Characters with Midjourney](https://www.youtube.com/watch?v=rZ-ljDmtbZg)
 
+***
 
 # Sommaire
 ## Doc fonctionnelle
