@@ -1,3 +1,5 @@
+# Brainstorming
+
 # Doc fonctionnelle
 * [Threat](https://github.com/WyrdoKward/Project-Cards-and-Dices/wiki/Threat)
 
