@@ -3,8 +3,12 @@
 * [Consistent Characters with Midjourney](https://www.youtube.com/watch?v=rZ-ljDmtbZg)
 
 ***
+***
 
 # Sommaire
+## Brainstorming
+* [Idées de cartes](https://github.com/WyrdoKward/Project-Cards-and-Dices/wiki/Id%C3%A9es-de-cartes)
+
 ## Doc fonctionnelle
 * [Threat](https://github.com/WyrdoKward/Project-Cards-and-Dices/wiki/Threat)
 
