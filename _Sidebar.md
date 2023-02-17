@@ -1,5 +1,6 @@
 # Brainstorming
-* [Idées de cartes](https://github.com/WyrdoKward/Project-Cards-and-Dices/wiki/Id%C3%A9es-de-cartes)
+* [Cartes](https://github.com/WyrdoKward/Project-Cards-and-Dices/wiki/Id%C3%A9es-de-cartes)
+* [Interface](https://github.com/WyrdoKward/Project-Cards-and-Dices/wiki/Id%C3%A9es-Interface)
 
 # Doc fonctionnelle
 * [Threat](https://github.com/WyrdoKward/Project-Cards-and-Dices/wiki/Threat)
