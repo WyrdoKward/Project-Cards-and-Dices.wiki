@@ -1,6 +1,6 @@
 # Les Dés des cartes
-Un lieu a différentes listes de loot. Chaque liste correspond à une face de dé.
-Le lieu a aussi un dé à 6 faces, correspondant aux différentes catégories possibles à rencontrer
+Un lieu a un dé constitué de 6 faces, chacune correspondant à une liste de loot.
+La face obtenue détermine parmi quelle liste de loot la nouvelle carte sera spawned.
 
 ## Exemple de Lieu : Forest
 > ## Faces du dé 
@@ -30,8 +30,11 @@ Lors de l'exploration, on lance les 2 dés pour connaitre le type de loot (dé d
 
 * _**Attention ne pas oublier que ces valeurs peuvent évoluer, il n'aura pas forcément toujours toutes les valeurs 1-6 consécutives.**_
     * Problème contourné en ajoutant des % aux loot du lieu. On calcul le résultat en faisant `Resultat F/Face max F`.
-    * Voir si on arrondi au sup ou à l'inf, pour pas avoir d'items impossibles à avoir
     * Penser à bien ordonner les valeurs des % dans le L pour que ça ai du sens que grande valeur de F = meilleur loot. (Ex : On ne met pas le diamond sur 0-10%, ca voudrait dire que c'est une faible valeur de dé qui permettrait de l'obtenir)
+    * Voir si on arrondi au sup ou à l'inf, pour pas avoir d'items impossibles à avoir
+    * Attention aux résultats aussi si un dé n'a plus un comme minimum !
+        * ex : un dé F `3,3,4,5,8` aura comme résultats possibles 37,5%, 50%, 62,5% et 100%.
+        * Donc un loot dans un range 0->20% par exemple ne pourra jamais être obtenu avec ce système de calcul.
 
 # Après le lancer
 
