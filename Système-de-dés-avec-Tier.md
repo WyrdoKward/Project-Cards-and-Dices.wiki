@@ -1,7 +1,7 @@
 # Les Dés des cartes
-* Un lieu a un dé constitué de 6 faces, chacune correspondant à une liste de loot.
-* Chaque objet dans la liste doit correspondre à un Tier.
-* La face obtenue détermine parmi quelle liste de loot la nouvelle carte sera spawned.
+Un lieu a un dé constitué de 6 faces, chacune correspondant à une liste de loot.  
+Chaque objet dans la liste doit correspondre à un Tier.  
+La face obtenue détermine parmi quelle liste de loot la nouvelle carte sera spawned.
 
 ## Exemple de Lieu : Forest
 > ## Faces du dé 
@@ -22,8 +22,9 @@
 >     * Gérard (Unique, => F ), T3
 
 
-Le follower qui explore le lieu a aussi son dé à 6 faces numériques, chaque valeur correspondant à un Tier.
-Au début du jeu, seuls les Tiers bas sont accessibles. Ex de dé de début de jeu  : `1,1,1,1,1,2`. _On peut imaginer des objets ou autres modificateurs qui changeraient ces valeurs de base._
+Le follower qui explore le lieu a aussi son dé à 6 faces numériques, chaque valeur correspondant à un Tier.  
+Au début du jeu, seuls les Tiers bas sont accessibles.  
+Ex de dé de début de jeu  : `1,1,1,1,1,2`. _On peut imaginer des objets ou autres modificateurs qui changeraient ces valeurs de base._
 
 * Le résultat des 2 dés donne la liste et l'item à spawn.
 * Il peut y avoir plusieurs objets de même Tier dans la liste, dans ce cas l'objet généré sera choisi au hasard.
@@ -41,5 +42,31 @@ Au début du jeu, seuls les Tiers bas sont accessibles. Ex de dé de début de j
 Ok, voir exemple
 # F => T
 > Trouver une manière de résoudre le combat pour savoir si c'est un SuccesToPrevent ou un FailToPrevent
+
+La Threat a son propre dé aussi.  
+Le Follower utilise son dé de combat. (Pour le moment c'est aussi un dé numérique à 6 faces, comme pour l'exploration, voir exemple ci-dessus).
+* On compare simplement les valeurs obtenues
+* En cas de draw, exécution de la menace comme si elle n'était pas gérée.
+* Attention il faut de base être toujours sûr d'avoir une possibilité de victoire, et de défaite
+    * Faces Réussite (`!`)/Echec (`x`) critique indépendant des valeurs ?
+    * Des objets pourrait modifier ces possibilités + tard, par exemple en remplaçant la face echec critique du follower
+    * Exemple : 
+        * Rat, T : `x,!,1,1,1,2`
+        * F : `x,!,1,1,1,2`
+
+| Threat | Follower | Winner |
+| ------ | -------- | ------ |
+| x | x | - |
+| x | * | F |
+| * | x | T |
+| ! | ! | - |
+| ! | * | T |
+| * | ! | F |
+| 1 | 2 | F |
+| 2 | 1 | T |
+| 1 | 1 | - |
+
+> Pour rester sur des comparaisons de int dans le code, `x = -100` et `! = 100`
+
 # F => Pnj
 > Comment le résultat du Dé de "charisme" influe sur la réponse du Pnj ? Est-ce que ce résultat doit être conditionné ?
