@@ -70,3 +70,7 @@ Le Follower utilise son dé de combat. (Pour le moment c'est aussi un dé numér
 
 # F => Pnj
 > Comment le résultat du Dé de "charisme" influe sur la réponse du Pnj ? Est-ce que ce résultat doit être conditionné ?
+
+# F => Expedition
+
+# F => Rituel/Craft
