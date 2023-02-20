@@ -46,13 +46,13 @@ Ok, voir exemple
 La Threat a son propre dé aussi.  
 Le Follower utilise son dé de combat. (Pour le moment c'est aussi un dé numérique à 6 faces, comme pour l'exploration, voir exemple ci-dessus).
 * On compare simplement les valeurs obtenues
-* En cas de draw, exécution de la menace comme si elle n'était pas gérée.
+* En cas de draw (`-`), exécution de la menace comme si elle n'était pas gérée.
 * Attention il faut de base être toujours sûr d'avoir une possibilité de victoire, et de défaite
     * Faces Réussite (`!`)/Echec (`x`) critique indépendant des valeurs ?
     * Des objets pourrait modifier ces possibilités + tard, par exemple en remplaçant la face echec critique du follower
     * Exemple : 
         * Rat, T : `x,!,1,1,1,2`
-        * F : `x,!,1,1,1,2`
+        * F : `x,!,1,1,2,3`
 
 | Threat | Follower | Winner |
 | ------ | -------- | ------ |
