@@ -1,7 +1,7 @@
 # Les Dés des cartes
-Un lieu a un dé constitué de 6 faces, chacune correspondant à une liste de loot.
-Chaque objet dans la liste doit correspondre à un Tier.
-La face obtenue détermine parmi quelle liste de loot la nouvelle carte sera spawned.
+* Un lieu a un dé constitué de 6 faces, chacune correspondant à une liste de loot.
+* Chaque objet dans la liste doit correspondre à un Tier.
+* La face obtenue détermine parmi quelle liste de loot la nouvelle carte sera spawned.
 
 ## Exemple de Lieu : Forest
 > ## Faces du dé 
@@ -9,13 +9,14 @@ La face obtenue détermine parmi quelle liste de loot la nouvelle carte sera spa
 >
 > _Le `x` indique un échec ?_
 > ## Listes de loot
-> * Ressources 
+> * Ressources (R)
 >     * Stone T1
+>     * Wood T1
 >     * Diamond T4
-> * Enemies  
+> * Threats (T)
 >     * Rat, T1
->     * Thief, T2
-> * PNJ 
+>     * Thief, T3
+> * PNJ (P)
 >     * Merchand, T1
 >     * Informateur, T2
 >     * Gérard (Unique, => F ), T3
@@ -25,5 +26,8 @@ Le follower qui explore le lieu a aussi son dé à 6 faces numériques, chaque v
 Au début du jeu, seuls les Tiers bas sont accessibles. Ex de dé de début de jeu  : `1,1,1,1,1,2`. _On peut imaginer des objets ou autres modificateurs qui changeraient ces valeurs de base._
 
 * Le résultat des 2 dés donne la liste et l'item à spawn.
-* Si aucun objet correspond au Tier obtenu, on loot l'objet du précédent Tier disponible. Ex : un résulat `R2` sur le lieu en exemple donne la Ressource de Tier 1 (Stone)
+* Il peut y avoir plusieurs objets de même Tier dans la liste, dans ce cas l'objet généré sera choisi au hasard.
+    * Ex : un résulat `R1` sur le lieu en exemple donnera au hasard Stone ou Wood
+* Si aucun objet correspond au Tier obtenu, on loot l'objet du précédent Tier disponible.
+    * Ex : un résulat `T2` sur le lieu en exemple donne la Threat de Tier 1 (Rat)
 * Chaque liste doit donc avoir obligatoirement un item de Tier 1. _Ajouter une validation sur ça sur les SO, ou bien un TU qui test tous les SO paramétrés ?_
