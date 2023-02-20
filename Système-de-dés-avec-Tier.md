@@ -31,3 +31,15 @@ Au début du jeu, seuls les Tiers bas sont accessibles. Ex de dé de début de j
 * Si aucun objet correspond au Tier obtenu, on loot l'objet du précédent Tier disponible.
     * Ex : un résulat `T2` sur le lieu en exemple donne la Threat de Tier 1 (Rat)
 * Chaque liste doit donc avoir obligatoirement un item de Tier 1. _Ajouter une validation sur ça sur les SO, ou bien un TU qui test tous les SO paramétrés ?_
+
+# Après le lancer
+
+* [ ] Comment évolue la liste de loot et les % après le retrait d'un PNJ unique ? Sachant que si en plus il est épéhmère, il doit revenir dans la liste de loot après sa disparition.
+
+# Compatibilité du système selon les interactions
+# F => L
+Ok, voir exemple
+# F => T
+> Trouver une manière de résoudre le combat pour savoir si c'est un SuccesToPrevent ou un FailToPrevent
+# F => Pnj
+> Comment le résultat du Dé de "charisme" influe sur la réponse du Pnj ? Est-ce que ce résultat doit être conditionné ?
