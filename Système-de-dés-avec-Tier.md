@@ -1,3 +1,7 @@
+# Problématiques
+Doit-on toujours utiliser le même dé pour un meme type d'interaction ?  
+Ex : gestion d'une Threat : forcément un déde combat `x,!,*,*,*,*` (voir plus bas), ou bien certaines threats nécessitent d'autres compétences pour être gérées ?
+
 # Les Dés des cartes
 Un lieu a un dé constitué de 6 faces, chacune correspondant à une liste de loot.  
 Chaque objet dans la liste doit correspondre à un Tier.  
