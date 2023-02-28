@@ -1,6 +1,7 @@
 # Ressources diverses
 **Graphisme**
 * [Consistent Characters with Midjourney](https://www.youtube.com/watch?v=rZ-ljDmtbZg)
+* [How to Program in Unity: State Machines Explained](https://www.youtube.com/watch?v=Vt8aZDPzRjI)
 
 ***
 ***
