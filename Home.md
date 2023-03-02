@@ -5,6 +5,7 @@
 
 **Architecture**
 * [How to Program in Unity: State Machines Explained](https://www.youtube.com/watch?v=Vt8aZDPzRjI)
+* [How to Program in Unity: Observer Pattern Explained](https://www.youtube.com/watch?v=NY_fzd8g5MU)
 
 ***
 ***
