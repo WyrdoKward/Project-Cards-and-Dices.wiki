@@ -2,6 +2,7 @@
 **Graphisme**
 * [Consistent Characters with Midjourney](https://www.youtube.com/watch?v=rZ-ljDmtbZg)
 * [Tuto UI unity (Canvas & buttons)](https://www.youtube.com/watch?v=IuuKUaZQiSU)
+* [UI menu, stretching & ratio](https://www.youtube.com/watch?v=lF26yGJbsQk)
 
 **Architecture**
 * [How to Program in Unity: State Machines Explained](https://www.youtube.com/watch?v=Vt8aZDPzRjI)
