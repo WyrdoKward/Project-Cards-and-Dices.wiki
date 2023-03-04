@@ -5,6 +5,7 @@
 * [UI menu, stretching & ratio](https://www.youtube.com/watch?v=lF26yGJbsQk)
 
 **IA**
+* [Annuaire d'outils IA](https://aitoptools.com/)
 * [UI with IA](https://medium.muz.li/ai-powered-design-the-future-of-user-interfaces-399bd3f10472)
 * [Consistent Characters with Midjourney](https://www.youtube.com/watch?v=rZ-ljDmtbZg)
 
