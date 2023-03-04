@@ -6,6 +6,8 @@
 
 **IA**
 * [Annuaire d'outils IA](https://aitoptools.com/)
+    * [Textures 3D](https://www.texturelab.xyz/)
+    * [Textures 2D](https://pixela.ai/)
 * [UI with IA](https://medium.muz.li/ai-powered-design-the-future-of-user-interfaces-399bd3f10472)
 * [Consistent Characters with Midjourney](https://www.youtube.com/watch?v=rZ-ljDmtbZg)
 
