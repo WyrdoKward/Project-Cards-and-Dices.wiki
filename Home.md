@@ -10,6 +10,7 @@
     * [Textures 2D](https://pixela.ai/)
 * [UI with IA](https://medium.muz.li/ai-powered-design-the-future-of-user-interfaces-399bd3f10472)
 * [Consistent Characters with Midjourney](https://www.youtube.com/watch?v=rZ-ljDmtbZg)
+* [I Tried MidJourney to create 2D Assets for Game in Unity](https://www.youtube.com/watch?v=-Z18PWEOj1I)
 
 
 ## Architecture
