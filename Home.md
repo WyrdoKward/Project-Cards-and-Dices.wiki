@@ -16,6 +16,7 @@
 ## Architecture
 * [[Book] Unity architecture](https://unity-architecture.com/)
 * [[Book] Game Programming patterns](https://gameprogrammingpatterns.com/contents.html)
+* [Overall Game Architecture](https://www.youtube.com/watch?v=tE1qH8OxO2Y)
 * [How to Program in Unity: State Machines Explained](https://www.youtube.com/watch?v=Vt8aZDPzRjI)
 * [How to Program in Unity: Observer Pattern Explained](https://www.youtube.com/watch?v=NY_fzd8g5MU)
 * [Observer Pattern - Implementation with events](https://www.youtube.com/watch?v=Yy7Dt2usGy0)
