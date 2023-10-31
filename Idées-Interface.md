@@ -12,3 +12,4 @@
 * nb variables selon les cartes
 * Peut être augmenté via Rituels/Crafts/Objets ou autre
 * 1 emplacement spécifique à un type de D, ou peut-on mettre n'importe quel D dedans ? (à 1ere vue, privilégier la 2e solution)
+* Est ce que les T ont aussi des emplacement de dés visibles ? (permet d'anticiper les probas, altérable via divers mécanismes...)
