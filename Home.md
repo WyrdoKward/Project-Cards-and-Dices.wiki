@@ -4,6 +4,10 @@
 * [Tuto UI unity (Canvas & buttons)](https://www.youtube.com/watch?v=IuuKUaZQiSU)
 * [UI menu, stretching & ratio](https://www.youtube.com/watch?v=lF26yGJbsQk)
 
+**Cards**
+* [3D card with canvas](https://www.reddit.com/r/Unity3D/comments/mmy1iz/creating_a_3d_card_prefab/)
+    * [Example](https://imgur.com/a/8OeaSum)
+
 **IA**
 * [Annuaire d'outils IA](https://aitoptools.com/)
     * [Textures 3D](https://www.texturelab.xyz/)
