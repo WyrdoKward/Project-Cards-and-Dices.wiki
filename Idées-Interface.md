@@ -8,6 +8,11 @@
     * /!\ Dans les Update() vérifier que y'a pas plusieurs timers qui finissent dans la même frame, et bien les faire les successivement
 
 # Cartes
+## Aspect général ##
+* Design de carte assez vivant : https://merly23.itch.io/fantasy-characters-sprites-game-cards-pack
+![image](https://github.com/WyrdoKward/Project-Cards-and-Dices/assets/42283252/c3a58653-906c-42c1-93f7-6fbd426a49cd)
+
+
 ## Emplacements de dés pour F/I
 * nb variables selon les cartes
 * Peut être augmenté via Rituels/Crafts/Objets ou autre
