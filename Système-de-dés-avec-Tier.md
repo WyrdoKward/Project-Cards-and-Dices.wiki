@@ -51,6 +51,7 @@ La Threat a son propre dé aussi.
 Le Follower utilise son dé de combat. (Pour le moment c'est aussi un dé numérique à 6 faces, comme pour l'exploration, voir exemple ci-dessus).
 * On compare simplement les valeurs obtenues
 * En cas de draw (`-`), exécution de la menace comme si elle n'était pas gérée.
+    * On peut imaginer que des objets ou autre attaché au F donnent l'avantage en cas de draw
 * Attention il faut de base être toujours sûr d'avoir une possibilité de victoire, et de défaite
     * Faces Réussite (`!`)/Echec (`x`) critique indépendant des valeurs ?
     * Des objets pourrait modifier ces possibilités + tard, par exemple en remplaçant la face echec critique du follower
