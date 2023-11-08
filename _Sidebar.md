@@ -2,6 +2,7 @@
 * [Cartes](https://github.com/WyrdoKward/Project-Cards-and-Dices/wiki/Id%C3%A9es-de-cartes)
 * [Interface](https://github.com/WyrdoKward/Project-Cards-and-Dices/wiki/Id%C3%A9es-Interface)
 * [Système de dés](https://github.com/WyrdoKward/Project-Cards-and-Dices/wiki/Syst%C3%A8me-de-d%C3%A9s-avec-Tier)
+* [Progression et engagement](https://github.com/WyrdoKward/Project-Cards-and-Dices/wiki/Progression-&-engagement)
 
 # Doc fonctionnelle
 * [Threat](https://github.com/WyrdoKward/Project-Cards-and-Dices/wiki/Threat)
