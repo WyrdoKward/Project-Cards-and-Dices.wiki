@@ -1,10 +1,11 @@
-# Boucle de jeu court terme
+# Boucle de jeu 
+## Court terme
 
 Le joueur snap des cartes follower `F`/`I` sur des lieux `L`, Menaces `T`, PNJ `P`, Expéditions `E` etc...  
 Un timer se met en place.  
 Une fois écoulé, un événement se produit (Loot, gestion de la menace, spwan d'une nouvelle carte...)  
 
-# Boucle de jeu moyen terme
+## Moyen terme
 
 En explorant et amassant des `R`, `O`, le joueur va pouvoir renforcer ses `F`/`I` afin de surmonter des challenges `T`,`L`,`E` de plus en plus ardus.  
 Cela lui permet de débloquer de nouvelles zones et découvrir le monde et le lore.  
