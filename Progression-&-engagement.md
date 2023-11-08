@@ -22,7 +22,7 @@ Le plaisir de l'exploration se fait par la visite de `L` et de `E` qui donnent d
 Chaque carte donne un peu d'infos sur le lore _(à la manière de Dark Souls ?)_  
 
 ## Hasard
-Le système de dés (ou de random dans le prototype) donne un petit shot de dopamine à chaque succès.
+Le système de dés (ou de random dans le prototype) donne un petit shot de dopamine à chaque succès.  
 L'amélioration des `F`/`I` et des dés donne des objectifs moyen terme qui engagent le joueur.
 
 # Challenges
