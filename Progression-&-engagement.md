@@ -1,3 +1,8 @@
+# Objectif long terme
+
+_A determiner selon l'histoire_  
+_Trouver un antagoniste_
+
 # Boucle de jeu 
 ## Court terme
 
@@ -9,12 +14,6 @@ Une fois écoulé, un événement se produit (Loot, gestion de la menace, spwan 
 
 En explorant et amassant des `R`, `O`, le joueur va pouvoir renforcer ses `F`/`I` afin de surmonter des challenges `T`,`L`,`E` de plus en plus ardus.  
 Cela lui permet de débloquer de nouvelles zones et découvrir le monde et le lore.  
-
-# Objectif long terme
-
-_A determiner selon l'histoire_  
-_Trouver un antagoniste_
-
 
 # Eléments de fun/addictifs
 
