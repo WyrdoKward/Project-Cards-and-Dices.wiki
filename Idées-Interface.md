@@ -12,6 +12,8 @@
 * Design de carte assez vivant : https://merly23.itch.io/fantasy-characters-sprites-game-cards-pack
 ![image](https://github.com/WyrdoKward/Project-Cards-and-Dices/assets/42283252/c3a58653-906c-42c1-93f7-6fbd426a49cd)
 
+* Cartes carrés permettent d'utiliser + facilement une grid pour gérer les placements.  
+A partir de là on peut même imaginer de la génération de terrain qui influe sur le positionnement des cartes. Element interessant si les simples cartes avec timer sont trop ennuyeuses. Attention, change beaucoup le scope !
 
 ## Emplacements de dés pour F/I
 * nb variables selon les cartes
