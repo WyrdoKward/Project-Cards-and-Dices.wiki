@@ -13,6 +13,7 @@
     * [Textures 3D](https://www.texturelab.xyz/)
     * [Textures 2D](https://pixela.ai/)
     * [Night Cafe](https://creator.nightcafe.studio/my-creations)
+   * [Pixel Ai generator](https://perchance.org/ai-pixel-art-generator)
 * [UI with IA](https://medium.muz.li/ai-powered-design-the-future-of-user-interfaces-399bd3f10472)
 * [Consistent Characters with Midjourney](https://www.youtube.com/watch?v=rZ-ljDmtbZg)
 * [I Tried MidJourney to create 2D Assets for Game in Unity](https://www.youtube.com/watch?v=-Z18PWEOj1I)
