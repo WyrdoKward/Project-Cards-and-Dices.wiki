@@ -11,7 +11,7 @@ On peut soit faire un système basique : 1 couleur = 1 action = 1 type de carte
 Ou bien on peut imaginer un système + riche : 1 couleur = 1 aspect/compétence, et chaque carte se gère avec un dé d'un aspect approprié
 * Ex : 
     * Rouge = agressivité => Gère des Treats via combat, ou bien des explorations épineuses, ou un PNJ retors...
-    * Vert = "exploration" basique
+    * Vert = "exploration" basique => Peut visiter des lieux + rapidement mais moins de loot, peut gérer des threat qui requièrent d'explorer... 
     * Jaune = perception => Permet d'explorer des lieux plus en finesse (Timer + long ?) en augmentant les Tiers de loot par rapport au Vert
 
 
