@@ -21,7 +21,6 @@ La face obtenue détermine parmi quelle liste de loot la nouvelle carte sera spa
 >     * Rat, T1
 >     * Thief, T3
 > * PNJ (P)
->     * Merchand, T1
 >     * Informateur, T2
 >     * Gérard (Unique, => F ), T3
 
@@ -35,7 +34,12 @@ Ex de dé de début de jeu  : `1,1,1,1,1,2`. _On peut imaginer des objets ou aut
     * Ex : un résulat `R1` sur le lieu en exemple donnera au hasard Stone ou Wood
 * Si aucun objet correspond au Tier obtenu, on loot l'objet du précédent Tier disponible.
     * Ex : un résulat `T2` sur le lieu en exemple donne la Threat de Tier 1 (Rat)
-* Chaque liste doit donc avoir obligatoirement un item de Tier 1. _Ajouter une validation sur ça sur les SO, ou bien un TU qui test tous les SO paramétrés ?_
+* Si une liste n'a pas de T1, mais des T supérieurs, on affiche une info
+    * Ex : un résultat `P1` ne correspond à rien dans le tableau, mais indiquer qu'un P>1 existe
+
+Remarques : 
+* Avec ce système de Tiers explicite, on force presque le joueur à noter les résultats pour suivre si il a des combinaisons inexplorées
+    * On peut imaginer un consommable à utiliser 1 fois par lieu qui révèle la table des loots ?
 
 # Après le lancer
 
