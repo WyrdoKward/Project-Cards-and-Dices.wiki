@@ -17,7 +17,9 @@ Ou bien on peut imaginer un système + riche : 1 couleur = 1 aspect/compétence,
 
 # Basique (blanc)
 
-Ce dé peut résoudre toutes les actions, mais est généralement plus faible. NE MARCHE QUE DANS UN SYSTEME OU TOUS LES DES SONT NUMERIQUES, incomatables avec [Système de dés spécifiques](https://github.com/WyrdoKward/Project-Cards-and-Dices/wiki/Syst%C3%A8me-de-d%C3%A9s-sp%C3%A9cifiques)
+Ce dé peut résoudre toutes les actions, mais est généralement plus faible.  
+NE MARCHE QUE DANS UN SYSTEME OU TOUS LES DES SONT NUMERIQUES, incomatables avec [Système de dés spécifiques](https://github.com/WyrdoKward/Project-Cards-and-Dices/wiki/Syst%C3%A8me-de-d%C3%A9s-sp%C3%A9cifiques).  
+Pour y remédier, il faudrait que chaque lieu génère son dé blanc en fonction du "niveau" du dé.
 
 On peut néanmoins imaginer plus tard dans le jeu des build "génériqus" qui se structurent autour d'un perso au dé lanc amélioré.
 
