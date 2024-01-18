@@ -33,6 +33,7 @@ Les dés d'exploration représentent les différentes actions qu'un `F` peut fai
 * `?` => Spawn n'importe quel élément dispo sur ce lieu
 * `R*` => octroie une Ressource présente sur ce lieu de rareté *
 * `T*` => spawn une threat de rareté *
+* `C*` => Spawn * currencyies
 * `X` => Echec, mais affiche une rumeur ou info sur ce lieu pour ne pas frustrer le joueur.
 
 Les dés avec rareté ne sont pas forcément labellisés ainsi sur l'UI.  
@@ -40,7 +41,7 @@ Les dés avec rareté ne sont pas forcément labellisés ainsi sur l'UI.
 * Pour les `T*` => un picto de monstre différent selon l'* etc
 
 Par exemple on peut imaginer les différentes variations du dé d'exploration : 
-* Basique `R1,R1,T1,T1,X,X`
-* "Chercheur de trésors" `R1,R1,R1,R2,R2,T1`  
+* Basique `R1,R1,C1,T1,X,X`
+* "Chercheur de trésors" `R1,R1,C2,R2,R2,T1`  
 * "Chasseur" `R1,T1,T1,T2,T2,?`  
 * ...
