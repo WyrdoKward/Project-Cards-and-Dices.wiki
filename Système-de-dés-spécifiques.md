@@ -14,10 +14,16 @@ Comment voir les D d'un point de vue de l'histoire ?
 
 ## Slots
 Les `F` disposent d'un nb limité de slots pour accueillir un dé.  
-Un slot vide peut acceuillir un nouveau D
+Un slot vide peut accueillir un nouveau D.
 * `F`(avec slot vide) + `D` => Ajoute un dé au follower
-Pour améliorer ou remplacer un dé, il faut d'abord le retirer du `F` via un `O` ou `P` spécifique.  
+Pour améliorer ou remplacer un dé, il faut d'abord le retirer du `F` via un `O` consommable ou `P` spécifique.  
+* `F`(sans slot disponible) + `D` => popup pour choisir quel D existant remplacer
 * `F` + `O` (retrait de D) => vide le slot + spawn une carte de `D` correspondant
+* `F` + `O` (ajout de slot) => ajoute un slot vide au `F`
+
+Si grâce à de multiples slots, le personnage possède plusieurs dés utilisables lors d'une même action, ils sont tous lancés.  
+Ex: 
+* `L` + `F`[`D`(chasseur), `D`(Chercheur de trésors)] => On lance les 2 dés pour ce lieu et spawn les 2 résultats.
 
 ## Amélioration
 Les dés sont améliorables face par face avec des objets.  
