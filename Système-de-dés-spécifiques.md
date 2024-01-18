@@ -39,8 +39,8 @@ Les dés avec rareté ne sont pas forcément labellisés ainsi sur l'UI.
 * Pour les `R*` => un picto de trésor de + en + gros
 * Pour les `T*` => un picto de monstre différent selon l'* etc
 
-Par exemple on peut imaginer une progression de dé tout fait ainsi : 
-* Base `R1,R1,T1,T1,X,X`
-* Puis `R1,R1,R1,R2,T1,T1`  
-* Puis `R1,R2,R2,T2,T2,?`  
+Par exemple on peut imaginer les différentes variations du dé d'exploration : 
+* Basique `R1,R1,T1,T1,X,X`
+* "Chercheur de trésors" `R1,R1,R1,R2,R2,T1`  
+* "Chasseur" `R1,T1,T1,T2,T2,?`  
 * ...
