@@ -1,0 +1,46 @@
+# Généralités
+
+Ce système de dés vise à simplifier et assouplir le système avec tiers.
+Selon le type d'actions, il y aura des dés différents, non numérique, mais plutot avec des actions/picto (cf Slice & Dice)
+
+Comment voir les D d'un point de vue de l'histoire ?
+* Amélioration technologique (cf les implants cyberpunk)
+   * PNJ pour les retirer = comme charcudoc
+* Amélioration + magique ?
+   * PNJ d'amélioration serait plutôt un shaman/magicien ?
+
+
+# Evolution
+
+## Slots
+Les `F` disposent d'un nb limité de slots pour accueillir un dé.  
+Un slot vide peut acceuillir un nouveau D
+* `F`(avec slot vide) + `D` => Ajoute un dé au follower
+Pour améliorer ou remplacer un dé, il faut d'abord le retirer du `F` via un `O` ou `P` spécifique.  
+* `F` + `O` (retrait de D) => vide le slot + spawn une carte de `D` correspondant
+
+## Amélioration
+Les dés sont améliorables face par face avec des objets.  
+Ou bien on peut entièrement remplacer le dé d'un slot d'un `F`.  
+La carte du dé retiré peut être stacké avec un `O` qui va lui modifier une face 
+* `D` + `O` (face) => Ouvre une popup pour choisir la face qui va être écrasée par la nouvelle.  
+
+
+# Types de dés
+## Exploration
+
+Les dés d'exploration représentent les différentes actions qu'un `F` peut faire sur ce lieu.
+* `?` => Spawn n'importe quel élément dispo sur ce lieu
+* `R*` => octroie une Ressource présente sur ce lieu de rareté *
+* `T*` => spawn une threat de rareté *
+* `X` => Echec, mais affiche une rumeur ou info sur ce lieu pour ne pas frustrer le joueur.
+
+Les dés avec rareté ne sont pas forcément labellisés ainsi sur l'UI.  
+* Pour les `R*` => un picto de trésor de + en + gros
+* Pour les `T*` => un picto de monstre différent selon l'* etc
+
+Par exemple on peut imaginer une progression de dé tout fait ainsi : 
+* Base `R1,R1,T1,T1,X,X`
+* Puis `R1,R1,R1,R2,T1,T1`  
+* Puis `R1,R2,R2,T2,T2,?`  
+* ...
