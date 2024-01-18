@@ -12,7 +12,7 @@ Une fois écoulé, un événement se produit (Loot, gestion de la menace, spwan 
 
 ## Moyen terme
 
-En explorant et amassant des `R`, `O`, le joueur va pouvoir renforcer ses `F`/`I` afin de surmonter des challenges `T`,`L`,`E` de plus en plus ardus.  
+En explorant et amassant des `R`, `O`, le joueur va pouvoir améliorer/crééer des dés et ainsi renforcer ses `F`/`I` afin de surmonter des challenges `T`,`L`,`E` de plus en plus ardus.  
 Cela lui permet de débloquer de nouvelles zones et découvrir le monde et le lore.  
 
 # Eléments de fun/addictifs
