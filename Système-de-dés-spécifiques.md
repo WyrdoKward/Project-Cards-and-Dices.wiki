@@ -18,7 +18,7 @@ Un slot vide peut accueillir un nouveau D.
 * `F`(avec slot vide) + `D` => Ajoute un dé au follower
 Pour améliorer ou remplacer un dé, il faut d'abord le retirer du `F` via un `O` consommable ou `P` spécifique.  
 * `F`(sans slot disponible) + `D` => popup pour choisir quel D existant remplacer
-* `F` + `O` (retrait de D) => vide le slot + spawn une carte de `D` correspondant
+* `F` + `O` (retrait de D) => vide le slot + spawn une carte de `D` correspondant (ou non, selon l'objet, le D peut être perdu)
 * `F` + `O` (ajout de slot) => ajoute un slot vide au `F`
 
 Si grâce à de multiples slots, le personnage possède plusieurs dés utilisables lors d'une même action, ils sont tous lancés.  
