@@ -5,6 +5,9 @@ Un follower (ou autre -invocation...) peut snapper sur la menace avant la fin du
 
 A la fin de son timer, peut disparaître après avoir causaé son méfait, ou bien réinitialiser le timer et recommencer jusqu'à ce que la menace soit gérée.
 
+La carte affiche l'action qui sera déclenchée à la fin du timer, pour que le joueur puisse agir ou non en connaissance de cause.  
+L'echec de attempt to resolve reste secret ?
+
 # Technique
 ## Fin du timer
 * Si gérée : Test si Failure ou Success via `ThreatOutcomeSO._thisCard.AttemptToResolve()`
